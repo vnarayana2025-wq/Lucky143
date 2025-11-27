@@ -1,0 +1,14 @@
+#!/bib/bash
+
+a=10
+b=1000
+
+if [ $a -gt $b ]
+
+then 
+	echo "this is true"
+
+else
+	"if condition is false"
+
+fi;
