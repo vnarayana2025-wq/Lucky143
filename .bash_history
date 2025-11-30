@@ -349,3 +349,21 @@ git add calu.sh
 git status
 git commit calu.sh -m "this is the first commit"
 git push calu.sh
+ls
+gid add .
+git add
+git add .
+pwd
+ls
+git init
+git add .
+git remote add "https://github.com/vnarayana2025-wq/Lucky143"
+git remote add orgin https://github.com/vnarayana2025-wq/Lucky143
+git push -u orgin master
+git push -u orgin main
+git remote add orgin https://github.com/vnarayana2025-wq/Lucky143/
+git push -u 
+git config username
+git config user.name
+git push -u master
+git push -u main
